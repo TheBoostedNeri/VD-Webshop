@@ -1,0 +1,126 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ffffff; /* Light grey background for contrast */
+}
+
+/* Cart container and header styles */
+.cart-container {
+    width: 97%;
+    background: #fff; /* White background for the cart container */
+    padding: 20px;
+    border: 2px solid #000000;
+}
+
+.cart-header h1 {
+    text-align: center;
+    color: #ffffff; /* Black color for headings */
+}
+
+/* Styling for the cart table */
+.cart-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.cart-table th,
+.cart-table td {
+    text-align: left;
+    padding: 8px;
+    border-bottom: 1px dashed #000; /* Black borders for definition */
+}
+
+.cart-table th {
+    background-color: #000000; /* Light grey header background */
+}
+
+/* Styling for product images */
+.item-image {
+    width: 100px;      /* Example: Set the width */
+    height: auto;      /* Maintain aspect ratio */
+    border-radius: 8px; /* Optional: Round the corners of the image */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* Optional: Add a shadow for depth */
+}
+
+/* Details within each cart item row */
+.item-details {
+    display: flex;
+    flex-direction: column; /* Change from column to row */
+    font-size: 20px;
+}
+
+.product-name {
+    font-size: 25px;
+    color: rgb(0, 0, 0); /* Black text for product names */
+}
+
+.product-brand {
+    font-size: 15px;
+    color: #333; /* Dark grey for less emphasis */
+}
+
+/* Quantity adjustment buttons */
+.quantity-btn {
+    font-size: 20px;
+    padding: 5px 7px;
+    cursor: pointer;
+    outline: none;
+    text-decoration: none;
+    color: #000000;
+}
+
+.quantity-value {
+    padding: 0 5px;
+    font-size: 20px;
+}
+
+/* Link to remove an item from the cart */
+.remove-item {
+    color: red;
+    font-size: 20px;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 3px 5px;
+    border-radius: 5px;
+    transition: background 0.3s ease-in-out, color 0.3s ease-in-out;
+}
+
+.remove-item:hover {
+    background-color: #ffd0d0;
+    color: rgba(255, 0, 0, 0.9);
+    padding: 3px 5px;
+    border-radius: 5px;
+}
+
+/* Footer actions within the cart */
+.cart-actions {
+    text-align: right;
+    margin-top: 20px;
+}
+
+.checkout-btn,
+.continue-shopping-btn {
+    background-color: #ffffff; /* Black buttons */
+    color: #000000; /* White text for contrast */
+    border: solid 2px #000000;
+    transition: all 0.3s ease-in-out;
+    padding: 10px 20px;
+    text-decoration: none;
+    margin: 5px;
+}
+
+.checkout-btn:hover,
+.continue-shopping-btn:hover {
+    background-color: #000000; /* Dark grey on hover */
+    color: #ffffff;
+}
+
+/* Styling for the grand total row */
+.cart-table tr:last-child {
+    background-color: #000000; /* Light grey for total row */
+    font-weight: bold;
+    color: white;
+    row-span: 5;
+}
